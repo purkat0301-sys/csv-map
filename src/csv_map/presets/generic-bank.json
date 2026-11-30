@@ -1,0 +1,87 @@
+{
+  "name": "generic-bank",
+  "description": "A typical bank or ledger export: date, description, amount or debit/credit, optional balance and reference.",
+  "required": [
+    "date"
+  ],
+  "canonical": [
+    "date",
+    "description",
+    "amount",
+    "debit",
+    "credit",
+    "balance",
+    "reference",
+    "currency",
+    "counterparty"
+  ],
+  "aliases": {
+    "date": [
+      "date",
+      "transaction_date",
+      "booking_date",
+      "value_date",
+      "posted",
+      "posting_date",
+      "valuedate"
+    ],
+    "description": [
+      "description",
+      "narrative",
+      "details",
+      "memo",
+      "particulars",
+      "transaction",
+      "text",
+      "narration"
+    ],
+    "amount": [
+      "amount",
+      "value",
+      "sum",
+      "transaction_amount"
+    ],
+    "debit": [
+      "debit",
+      "withdrawal",
+      "withdrawals",
+      "money_out",
+      "paid_out",
+      "outflow"
+    ],
+    "credit": [
+      "credit",
+      "deposit",
+      "deposits",
+      "money_in",
+      "paid_in",
+      "inflow"
+    ],
+    "balance": [
+      "balance",
+      "running_balance",
+      "closing_balance",
+      "available"
+    ],
+    "reference": [
+      "reference",
+      "ref",
+      "transaction_id",
+      "id",
+      "cheque",
+      "check_no"
+    ],
+    "currency": [
+      "currency",
+      "ccy",
+      "curr"
+    ],
+    "counterparty": [
+      "counterparty",
+      "payee",
+      "payer",
+      "name",
+      "beneficiary"
+    ]
+  }
+}
