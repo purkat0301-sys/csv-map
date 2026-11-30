@@ -1,0 +1,56 @@
+{
+  "name": "stripe-payments",
+  "description": "Column aliases taken from Stripe's published payments CSV export headers (Created (UTC), Amount, Fee, ...).",
+  "required": [
+    "date",
+    "amount"
+  ],
+  "canonical": [
+    "date",
+    "order_id",
+    "amount",
+    "fee",
+    "net",
+    "currency",
+    "description",
+    "status",
+    "customer"
+  ],
+  "aliases": {
+    "date": [
+      "created_(utc)",
+      "created (utc)",
+      "created",
+      "created_utc"
+    ],
+    "order_id": [
+      "id",
+      "payment_id",
+      "charge_id"
+    ],
+    "amount": [
+      "amount"
+    ],
+    "fee": [
+      "fee"
+    ],
+    "net": [
+      "net"
+    ],
+    "currency": [
+      "currency"
+    ],
+    "description": [
+      "description",
+      "payment_description"
+    ],
+    "status": [
+      "status"
+    ],
+    "customer": [
+      "customer_email",
+      "customer",
+      "customer_id"
+    ]
+  }
+}

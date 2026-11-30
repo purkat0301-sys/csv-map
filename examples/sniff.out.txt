@@ -1,0 +1,14 @@
+generic-bank: 6 column(s) matched
+  Date -> date
+  Narration -> description
+  Withdrawal -> debit
+  Deposit -> credit
+  Balance -> balance
+  Reference -> reference
+generic-sales: 1 column(s) matched, missing required: amount
+  Date -> date
+gumroad-sales: 1 column(s) matched, missing required: amount
+  Date -> date
+paypal-activity: 1 column(s) matched
+  Date -> date
+stripe-payments: 0 column(s) matched, missing required: date, amount

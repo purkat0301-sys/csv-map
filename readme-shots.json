@@ -1,0 +1,28 @@
+{
+  "shots": [
+    {
+      "output": "docs/sniff.svg",
+      "command": [
+        "csv-map",
+        "sniff",
+        "examples/bank.csv"
+      ],
+      "expect_exit": 0,
+      "cols": 100,
+      "title": "csv-map sniff examples/bank.csv"
+    },
+    {
+      "output": "docs/check.svg",
+      "command": [
+        "csv-map",
+        "check",
+        "examples/bank.csv",
+        "--preset",
+        "generic-bank"
+      ],
+      "expect_exit": 0,
+      "cols": 70,
+      "title": "csv-map check examples/bank.csv --preset generic-bank"
+    }
+  ]
+}

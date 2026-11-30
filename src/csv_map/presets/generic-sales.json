@@ -1,0 +1,76 @@
+{
+  "name": "generic-sales",
+  "description": "A typical sales or payout export: date, order, amounts, optional fee, sku and currency.",
+  "required": [
+    "date",
+    "amount"
+  ],
+  "canonical": [
+    "date",
+    "order_id",
+    "amount",
+    "fee",
+    "net",
+    "currency",
+    "sku",
+    "description",
+    "status"
+  ],
+  "aliases": {
+    "date": [
+      "date",
+      "created",
+      "created_at",
+      "sale_date",
+      "order_date",
+      "payout_date"
+    ],
+    "order_id": [
+      "order_id",
+      "order",
+      "order_number",
+      "sale_id",
+      "payment_id",
+      "id"
+    ],
+    "amount": [
+      "amount",
+      "gross",
+      "total",
+      "subtotal",
+      "price"
+    ],
+    "fee": [
+      "fee",
+      "fees",
+      "commission",
+      "platform_fee"
+    ],
+    "net": [
+      "net",
+      "net_amount",
+      "payout",
+      "you_received"
+    ],
+    "currency": [
+      "currency",
+      "ccy"
+    ],
+    "sku": [
+      "sku",
+      "item",
+      "product",
+      "product_id"
+    ],
+    "description": [
+      "description",
+      "product_name",
+      "item_name",
+      "title"
+    ],
+    "status": [
+      "status",
+      "state"
+    ]
+  }
+}

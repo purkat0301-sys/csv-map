@@ -1,0 +1,60 @@
+{
+  "name": "gumroad-sales",
+  "description": "Column aliases taken from Gumroad's published sales export headers (Purchase Date, Amount, ...).",
+  "required": [
+    "date",
+    "amount"
+  ],
+  "canonical": [
+    "date",
+    "order_id",
+    "amount",
+    "fee",
+    "net",
+    "currency",
+    "sku",
+    "description",
+    "status"
+  ],
+  "aliases": {
+    "date": [
+      "purchase_date",
+      "purchase date",
+      "created_at",
+      "date"
+    ],
+    "order_id": [
+      "sale_id",
+      "order_id",
+      "id"
+    ],
+    "amount": [
+      "amount",
+      "price",
+      "gross"
+    ],
+    "fee": [
+      "gumroad_fee",
+      "fee"
+    ],
+    "net": [
+      "net",
+      "amount_received"
+    ],
+    "currency": [
+      "currency"
+    ],
+    "sku": [
+      "sku",
+      "product_id"
+    ],
+    "description": [
+      "product_name",
+      "product",
+      "name"
+    ],
+    "status": [
+      "status"
+    ]
+  }
+}

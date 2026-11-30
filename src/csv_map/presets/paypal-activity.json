@@ -1,0 +1,48 @@
+{
+  "name": "paypal-activity",
+  "description": "Column aliases taken from PayPal's published activity CSV headers (Date, Name, Type, Gross, Fee, Net, ...).",
+  "required": [
+    "date"
+  ],
+  "canonical": [
+    "date",
+    "counterparty",
+    "type",
+    "status",
+    "amount",
+    "fee",
+    "net",
+    "currency",
+    "reference"
+  ],
+  "aliases": {
+    "date": [
+      "date"
+    ],
+    "counterparty": [
+      "name"
+    ],
+    "type": [
+      "type"
+    ],
+    "status": [
+      "status"
+    ],
+    "amount": [
+      "gross"
+    ],
+    "fee": [
+      "fee"
+    ],
+    "net": [
+      "net"
+    ],
+    "currency": [
+      "currency"
+    ],
+    "reference": [
+      "transaction_id",
+      "transaction id"
+    ]
+  }
+}
